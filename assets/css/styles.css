@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* down all font-size 16px to 10px = 1 rem */
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  /* set default font */
+  font-family: "Poppins", sans-serif;
+}
+
+/* ============ common using ============ */
+a {
+  text-decoration: none;
+}
+
+.main-content {
+  /* luôn cách lề 1 khoảng mỗi bên 24px khi co browser */
+  max-width: calc(100% - 48px);
+  width: 1170px;
+
+  /* auto căn giữa */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  /* class btn của tag a có default là inline */
+  display: inline-block;
+  padding: 0 16px;
+  min-width: 118px;
+  /* dùng line-height thay cho height để căn giữa theo chiều dọc */
+  line-height: 50px;
+
+  color: #fff;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  border-radius: 24.5px;
+  background: #171100;
+}
+/* ============ header ============ */
+.header {
+  background: #fffcf4;
+}
+
+.header .body {
+  display: flex;
+
+  /* căn giữa theo chiều dọc cho logo-nav-btn */
+  align-items: center;
+
+  /* trên - trái phải - dưới */
+  padding: 36px 0 8px;
+}
+
+.header.fixed {
+  position: sticky;
+  /* trôi đến cách top 8px thì dừng hẳn lại */
+  top: -28px;
+}
+
+.nav {
+  margin-left: auto;
+}
+
+.nav ul {
+  display: flex;
+}
+
+.nav a {
+  /* set positon cho thẻ cha gần nhất của rectangle */
+  position: relative;
+
+  /* nên dùng padding vì tăng tính tương tác người dùng*/
+  padding: 8px 21px;
+  color: #5f5b53;
+  font-size: 1.6rem;
+}
+
+.nav li.active a,
+.nav a:hover {
+  color: #171100;
+  font-size: 1.6rem;
+  /* vì font-weight có độ giật nhẹ khi hover => dùng text-shadow thay thế
+  font-weight: 600; */
+  text-shadow: 1px 0 0 currentColor;
+}
+
+.nav li.active a::after {
+  /* để sử dụng before/after cần có content="" */
+  content: "";
+
+  /* default của after là inline => đổi thành block/inline-block */
+  display: inline-block;
+  width: 12px;
+  height: 2px;
+
+  border-radius: 1px;
+  background: #171100;
+
+  position: absolute;
+  left: 21px;
+  bottom: 7px;
+}
+
+.header .action {
+  /* btn cách trái 70px, và các li đã padding trái phải 21px */
+  margin-left: 49px;
+}
+
+.header .btn-sign-up {
+  min-width: 144px;
+}
