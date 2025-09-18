@@ -53,7 +53,17 @@ a {
   opacity: 0.8;
 }
 
+.heading-lv2 {
+  color: #171100;
+  font-family: var(--font-sen);
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.26; /* 126.316% 48px;*/
+  letter-spacing: -0.76px;
+}
+
 /* ============ header ============ */
+.hero,
 .header {
   background: #fffcf4;
 }
@@ -132,7 +142,6 @@ a {
 .hero .body {
   /* ảnh cách trên 64px nhưng btn-sign-up đã padding xuống 8px trước đó */
   padding: 56px 0 65px;
-  background: #fffcf4;
   display: flex;
 }
 
@@ -289,4 +298,54 @@ a {
 
 .hero .desc-stats strong:nth-child(2) {
   margin-left: 28px;
+}
+
+/* ============ popular course ============ */
+.popular {
+  margin-top: 135px;
+  /* mặc dù không thấy padding nhưng nên thêm để tăng tính dễ mở rộng sau này */
+  padding: 65px 0;
+}
+
+.popular-top {
+  display: flex;
+  align-items: center;
+}
+
+.popular-top .desc {
+  margin-top: 16px;
+  width: 458px;
+  color: #5f5b53;
+  font-size: 1.8rem;
+  line-height: 1.67; /* 166.667% 30px*/
+}
+
+.popular-top .popular-right {
+  margin-left: auto;
+  display: flex;
+  gap: 18px;
+}
+
+.popular-right .control-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popular-right .control-btn svg {
+  width: 6px;
+  height: 12px;
+}
+
+.popular-right .control-btn:hover {
+  background: var(--primary-color);
+  color: #fff;
+  cursor: pointer;
 }
