@@ -62,6 +62,22 @@ a {
   letter-spacing: -0.76px;
 }
 
+/* giới hạn số dòng hiển thị */
+.line-clamp {
+  display: -webkit-box;
+  -webkit-line-clamp: var(--line-clamp, 1);
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp.line-2 {
+  --line-clamp: 2;
+}
+
+.break-all {
+  word-break: break-all;
+}
+
 /* ============ header ============ */
 .hero,
 .header {
@@ -357,6 +373,8 @@ a {
 }
 
 .popular .course-item {
+  /* chống vỡ giao diện */
+  flex: 1;
   border-radius: 12px;
   border: 1px solid #e2dfda;
   background: #fff;
